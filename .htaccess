@@ -1,0 +1,17 @@
+#----------------------------
+CONFIGURACION DE ERRORES Y DIRECCIONES
+#----------------------------
+#1. Vamos a indicar cual es la página de error 404.
+# Cuando algún servidor encuentre un error(no encontró un archivo), mostrará /404.html
+
+#MOSTRAR ESTA PAGINA CUANDO PASA EL ERROR 404
+Error document 404 /404.html
+
+#2. Redirección 301 (De una URL vieja a una URL nueva)
+# Sintaxis: Redirect 301 /pagina_vieja.html / pagina_nueva.html
+
+# REDIRECCION PERMANENTE 301
+Redirect 301 /quienes_somos.html /nosotros.html
+Redirect 301 /contactenos.html /contacto.html
+
+#---------------------------
